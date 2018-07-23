@@ -1,1 +1,2 @@
-Welcome to the allure-nunit wiki!
+Documentation for **NUnit.Allure**
+
