@@ -9,13 +9,13 @@
 ```cs
 [TestFixture]
 [AllureNUnit]
+[AllureSubSuite("Example")]
+[AllureSeverity(AllureSeverity.Critical)]      
 public class Tests
 {
     [Test]
-    [AllureTest("I'm a test")]
     [AllureTag("NUnit","Debug")]
     [AllureIssue("GitHub#1", "https://github.com/unickq/allure-nunit")]
-    [AllureSeverity(AllureSeverity.Critical)]
     [AllureFeature("Core")]
     public void EvenTest([Range(0, 5)] int value)
     {
