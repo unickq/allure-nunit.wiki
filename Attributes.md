@@ -1,8 +1,8 @@
 # Attributes
-## Class attributes
-* **AllureNUnit** - main attribute for Allure reporting
+## Class only attributes
+* **AllureNUnit** - main attribute for Allure reporting.
 * AllureDisplayIgnored - adds ignored test to reports.
-## Method attributes
+## Class and method attributes
 #### Suite attributes:
 * AllureParentSuite
 * AllureSuite
