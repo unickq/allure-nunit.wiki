@@ -43,6 +43,30 @@ class TestClass
             throw new Exception("I'm an exception");
         });
     }
+
+    private readonly string[] _adeleSong =
+    {
+        "Hello, it's me",
+        "I was wondering if after all these years you'd like to meet",
+        "To go over everything",
+        "They say that time's supposed to heal ya",
+        "But I ain't done much healing"
+    };
+
+    [Test]
+    [AllureEpic("Song")]
+    [AllureSuite("Adele")]
+    [AllureSubSuite("Hello")]
+    public void TestWithSteps()
+    {
+        //Allure Steps Example
+        foreach (var str in _adeleSong)
+            AllureLifecycle.Instance.WrapInStep(() =>
+            {
+                Thread.Sleep(100 * new Random().Next(1, 10));
+                Console.WriteLine(str + Environment.NewLine);
+            }, str);
+    }
 }
 ```
 
