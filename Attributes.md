@@ -19,3 +19,4 @@
 * AllureTag
 * AllureSeverity
 * AllureOwner
+* [AllureStep](https://github.com/unickq/allure-nunit/wiki/AllureStep)
