@@ -20,3 +20,17 @@ public void MethodExample()
     //Step name = "MethodExample"
 }
 ```
+
+Also you can parse allurestep parameters with indexes 
+```csharp
+[Test]
+public void Test1()
+{
+   StepSample("user", "pwd123");
+}
+
+[AllureStep("Login with user {0} and password {1}")]
+public void StepSample(string username, string password)
+{}
+```
+![image](https://user-images.githubusercontent.com/6696821/77404278-23c9e500-6dba-11ea-986d-819f35f3602c.png)
