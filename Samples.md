@@ -71,5 +71,5 @@ class TestClass
 ```
 
 #### Example project:
-Test samples could be found at [TestSamples](https://github.com/unickq/allure-nunit/tree/master/src/TestSamples) folder.
+Test samples could be found in [TestSamples](https://github.com/unickq/allure-nunit/tree/master/src/allure-nunit-tests) folder.
 
