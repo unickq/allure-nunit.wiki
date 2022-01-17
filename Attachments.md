@@ -17,7 +17,7 @@ public static void Diff()
     AllureLifecycle.Instance.AddScreenDiff("expected.png", "actual.png", "diff.png");
 }
 ```
-###### screenshotDiff abel is not required.
+###### screenshotDiff label is not required.
 
 
 
