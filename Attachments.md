@@ -1,4 +1,4 @@
-Make sure you use [AllureNUnit(false)], so the attachments added directly to testResult and not root testCase
+Make sure you use `[AllureNUnit(false)]`, so the attachments added directly to **testResult** and not root **testCase**
 
 ### Attachments
 ```cs
