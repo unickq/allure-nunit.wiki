@@ -1,21 +1,24 @@
-# Attributes
 ## Class only attributes
 * **AllureNUnit** - main attribute for Allure reporting.
-* AllureDisplayIgnored - adds ignored test to reports.
+  - `[AllureNUnit]` - creates base root test step. Is useful for displaying setUp/tearDown method results
+  - `[AllureNUnit(false)]` - doesn't creates root test step. Is required for [ScreenDiffs](https://github.com/unickq/allure-nunit/wiki/Attachments#screen-diffs)
+
+* **AllureDisplayIgnored** - adds ignored test to reports.
 ## Class and method attributes
-#### Suite attributes:
+### Suite attributes:
 * AllureParentSuite
 * AllureSuite
 * AllureSubSuite
-#### Behaviours attributes:
+### Behaviours attributes:
 * AllureEpic
 * AllureFeature
 * AllureStory
-#### Links attributes:
+### Links attributes:
 * AllureTms
 * AllureLink
 * AllureIssue
-#### Other attributes:
+### Other attributes:
+* AllureLabel
 * AllureTag
 * AllureSeverity
 * AllureOwner
